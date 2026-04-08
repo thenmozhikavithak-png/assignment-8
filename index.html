@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDY LIST</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    
+    <h1 class="m-5 ">STUDY LIST</h1>
+    <nav >
+        
+        <button type="button" class="btn btn-warning btn-lg" onclick="addtask()">CREATE</button>
+        <a href="#container"><button type="button" class="btn btn-success btn-lg" onclick="displaytask()">DISPLAY</button></a>
+        <button type="button" class="btn btn-info btn-lg" onclick="updatetask(0)">UPDATE</button>
+        
+        <button  type="button" class="btn btn-danger btn-lg" onclick="deletetask()">DELETE</button>
+        
+    </nav>
+<div id="container">
+    <h1>TOPICS  FOR  STUDY  LIST</h1>
+    <div class="container mt-5 text-center">
+    <table class="table table-bordered w-75 " id="dis">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">TASK</th>
+      <th scope="col">STATUS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>HTML</td>
+      <td><select class="status">
+        <option disabled>SELECT</option>
+  <option value="pending">Pending</option>
+  <option value="in progress">In Progress</option>
+  <option value="done">Done</option>
+</select></td>
+      
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>CSS</td>
+      
+      <td><select class="status">
+<option disabled>SELECT</option>
+  <option value="pending">Pending</option>
+  <option value="in progress">In Progress</option>
+  <option value="done">Done</option>
+</select></td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>BOOSTRAP</td>
+      
+      <td><select class="status">
+<option disabled>SELECT</option>
+  <option value="pending">Pending</option>
+  <option value="in progress">In Progress</option>
+  <option value="done">Done</option>
+</select></td>
+    </tr>
+    
+  </tbody>
+</table>
+</div>
+<div class="d-flex justify-content-center align-items-center m-5">
+ <button type="button" class="btn d-flex btn-primary btn-lg " onclick="savetask()">SAVE</button>
+        </div>
+        </div>
+ <script src="script.js"></script>   
+</body>
+</html> 

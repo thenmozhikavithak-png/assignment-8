@@ -1,0 +1,34 @@
+*
+{
+    margin:0;
+    padding:0;
+}
+h1{
+   
+    display: flex;
+    justify-content: center;
+}
+body
+{
+    background-image: url("study.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+nav
+{
+    display: flex;
+    justify-content: space-evenly;
+    ;
+}
+.table
+{
+    width:70%;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+#container
+{
+    margin-top: 100px;;
+}
